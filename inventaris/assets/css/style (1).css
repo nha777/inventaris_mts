@@ -1,0 +1,145 @@
+/* --- IMPORT FONT MODERN --- */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap');
+
+:root {
+    /* PALET WARNA MONOKROM (Grayscale Premium) */
+    --bs-primary: #18181b;       /* Hitam Pekat (Zinc-900) - Untuk Aksi Utama */
+    --bs-primary-hover: #27272a; /* Hitam Agak Terang (Zinc-800) */
+    
+    --bs-secondary: #71717a;     /* Abu-abu Sedang (Zinc-500) */
+    
+    --bs-success: #18181b;       /* Kita ganti Hijau jadi Hitam untuk konsistensi tema */
+    --bs-info: #52525b;          /* Abu-abu Gelap (Zinc-600) */
+    --bs-warning: #a1a1aa;       /* Abu-abu Terang (Zinc-400) */
+    --bs-danger: #ef4444;        /* Merah tetap Merah (Desaturated) untuk warning fatal */
+
+    --bs-body-bg: #f8fafc;       /* Putih Kebiruan Sangat Muda (Slate-50) */
+    --bs-card-bg: #ffffff;
+    
+    /* Shadow Halus */
+    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+    
+    --radius-lg: 12px; /* Sudut membulat yang pas */
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 14px;
+}
+
+/* --- 1. NAVBAR SERAGAM (Modern Black) --- */
+.navbar {
+    background-color: #ffffff !important; /* Navbar Putih Bersih */
+    border-bottom: 1px solid #e4e4e7;
+    box-shadow: var(--shadow-sm) !important;
+    padding: 0.8rem 0;
+}
+
+.navbar-brand {
+    color: #18181b !important; /* Text Hitam */
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.nav-link {
+    color: #71717a !important; /* Text Abu */
+    font-weight: 500;
+    font-size: 0.95rem;
+    padding: 0.5rem 1rem !important;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.nav-link:hover, .nav-link.active {
+    color: #18181b !important; /* Hover jadi Hitam */
+    background-color: #f4f4f5; /* Background abu sangat muda */
+}
+
+/* --- 2. CARD & CONTAINER --- */
+.card {
+    border: 1px solid #e4e4e7; /* Border tipis abu */
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    background: var(--bs-card-bg);
+}
+
+.card-header {
+    background-color: #fafafa; /* Header abu sangat muda */
+    border-bottom: 1px solid #e4e4e7;
+    padding: 1.2rem 1.5rem;
+    font-weight: 600;
+    color: #18181b;
+}
+
+/* --- 3. TOMBOL (BUTTONS) --- */
+.btn {
+    border-radius: 8px;
+    padding: 0.5rem 1rem;
+    font-weight: 500;
+    border: 1px solid transparent;
+    box-shadow: var(--shadow-sm);
+}
+
+/* Primary Button jadi Hitam */
+.btn-primary, .btn-success {
+    background-color: var(--bs-primary);
+    border-color: var(--bs-primary);
+    color: white;
+}
+
+.btn-primary:hover, .btn-success:hover {
+    background-color: var(--bs-primary-hover);
+    border-color: var(--bs-primary-hover);
+}
+
+/* Secondary Button jadi Putih/Border Abu */
+.btn-outline-secondary, .btn-outline-dark, .btn-outline-primary {
+    background-color: white;
+    border-color: #d4d4d8;
+    color: #3f3f46;
+}
+
+.btn-outline-secondary:hover {
+    background-color: #f4f4f5;
+    color: #18181b;
+    border-color: #d4d4d8;
+}
+
+/* --- 4. TABEL --- */
+.table thead th {
+    background-color: #f4f4f5; /* Header tabel abu muda */
+    color: #52525b;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+    border-bottom: 1px solid #e4e4e7;
+}
+
+.table tbody td {
+    border-bottom: 1px solid #f4f4f5;
+    color: #3f3f46;
+}
+
+/* --- 5. KODE / BADGE --- */
+.text-code {
+    font-family: 'JetBrains Mono', monospace;
+    background-color: #f4f4f5;
+    color: #18181b;
+    border: 1px solid #e4e4e7;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+.badge {
+    font-weight: 500;
+    border: 1px solid transparent;
+}
+
+/* Badge Nuansa Abu */
+.bg-success { background-color: #dcfce7 !important; color: #166534 !important; border: 1px solid #bbf7d0; } /* Hijau pucat elegan */
+.bg-warning { background-color: #fef9c3 !important; color: #854d0e !important; border: 1px solid #fde047; } /* Kuning pucat */
+.bg-danger  { background-color: #fee2e2 !important; color: #991b1b !important; border: 1px solid #fecaca; } /* Merah pucat */
+.bg-secondary { background-color: #f4f4f5 !important; color: #52525b !important; border: 1px solid #e4e4e7; } /* Abu */

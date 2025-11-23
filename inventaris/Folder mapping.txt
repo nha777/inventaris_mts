@@ -1,0 +1,31 @@
+inventaris-mts/
+├── assets/                  # File statis (Frontend)
+│   ├── css/                 # Custom CSS
+│   ├── js/                  # Custom JS (Termasuk script
+│   ├── img/                 # Logo, icon aplikasi
+│   └── vendor/              # Bootstrap 5, Datatables 
+├── config/
+│   ├── database.php         # Koneksi database
+│   └── functions.php        # Kumpulan fungsi (CRUD, 
+├── uploads/                 # Tempat simpan gambar 
+│   ├── aset/
+│   └── qr-code/             # Cache gambar QR (opsional,
+├── vendor/                  # Folder dari Composer 
+├── views/                   # Halaman antarmuka (UI)
+│   ├── admin/               # Halaman khusus Admin 
+│   │   ├── dashboard.php
+│   │   ├── aset-tetap/
+│   │   ├── habis-pakai/
+│   │   ├── peminjaman/
+│   │   ├── laporan/
+│   │   └── scan-masal.php   # [FITUR BARU] Halaman Mode 
+│   ├── tu/                  # Halaman Staf TU
+│   ├── peminjam/            # Halaman Peminjam (Guru/Si
+│   ├── layouts/             # Header, Sidebar, Footer (
+│   └── login.php
+├── action/                  # Logic pemroses data 
+│   ├── process_aset.php
+│   ├── process_peminjaman.php
+│   └── api_scan.php         # Endpoint untuk menangani 
+├── index.php                # Router utama / Halaman 
+└── composer.json            # Manajemen library

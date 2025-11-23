@@ -1,0 +1,281 @@
+Daftar Satuan Benda (Super Lengkap & Panjang Banget)
+
+Satuan umum / dasar:
+buah
+biji
+butir
+bulir
+potong
+iris
+siung
+ikat
+lembar
+helai
+keping
+batang
+unit
+pasang
+kepal
+bongkah
+gumpal
+butir
+butir kecil
+butir besar
+lapis
+lembaran
+serpih
+piring
+mangkok
+cup
+cangkir
+gelas
+sendok
+ons
+gram
+kilogram
+liter
+mililiter
+meter
+sentimeter
+milimeter
+kubik
+gulung
+roll
+slab
+bal
+blok
+papan
+tangkai
+ranting
+tubuh
+benda
+pot
+koli
+kardus
+dus
+kontainer
+peti
+kotak
+kaset
+pak
+bundle
+ikat besar
+ikat kecil
+set
+paket
+kit
+strip
+sachet
+renteng
+botol
+kaleng
+karung
+ember
+pail
+drum
+tong
+tabung
+ampul
+kapsul
+tablet
+vial
+kantong
+wadah
+rak
+slot
+grid
+panel
+bingkai
+frame
+lembar film
+lembar logam
+piringan
+disk
+chip
+modul
+komponen
+keping data
+folder
+berkas
+kartu
+lembar label
+tumpuk
+stapel
+unit rakitan
+segmen
+bagian
+panel
+helai serat
+butir resin
+pelet
+granul
+butiran pasir
+butir logam
+selongsong
+kapsul kecil
+butir obat
+keping plastik
+keping kayu
+bilah
+pisau
+tangkai besi
+gulungan kawat
+pita
+strip panjang
+serat
+untai
+utas
+helai benang
+skein (untai benang besar)
+cone benang
+spool benang
+reel
+gulungan film
+gulungan pita audio
+gulungan kertas
+gulung besar industri
+lembar karet
+lembar kain
+meter kain
+bal kain
+bal kertas
+pak kertas
+ream (500 lembar)
+box (isi alat kantor)
+kardus media
+boks penyimpanan
+container mini
+rak kecil
+rak besar
+slot kartu
+slot modul
+slot baterai
+baterai
+sel
+casing
+housing
+shell
+body
+panel depan
+panel belakang
+potongan
+pecahan
+fragmen
+segumpal
+setitik
+serpihan
+pecahan kecil
+pecahan besar
+unit display
+unit sensor
+unit chip
+modul memori
+modul sistem
+komponen elektronik
+benda padat
+benda cair
+benda gas (tabung)
+ampul kecil
+botol mini
+botol besar
+galon
+jerigen
+tangki
+drum baja
+drum plastik
+container bulk
+
+Satuan untuk barang industri & teknik:
+lembar pelat
+lembar baja
+batang baja
+batang tembaga
+batang aluminium
+pipa
+pipa kecil
+pipa besar
+segmen pipa
+keping logam
+blok logam
+ingot
+billet
+slab baja
+coil logam
+roll baja
+plat baja
+panel fiber
+panel kayu
+panel gipsum
+papan triplek
+sheet plastik
+sheet kaca
+keping kaca
+ubin
+keping ubin
+papan lantai
+keping lantai
+lembar gypsum
+lembar polikarbonat
+roll geotekstil
+roll wallpaper
+roll karpet
+bal karpet
+container material
+bundle kayu
+ikat bambu
+batang bambu
+bal jerami
+ikat jerami
+
+Satuan untuk barang kecil:
+biji manik
+butir manik
+butir paku
+butir baut
+butir mur
+unit baut
+set baut
+keping klip
+keping pin
+kartu memori
+keping SIM
+unit flash drive
+unit kabel
+meter kabel
+roll kabel
+coil kabel
+strip kabel
+
+Satuan untuk alat & perlengkapan:
+set alat
+boks alat
+kotak perkakas
+rack alat
+unit mesin
+unit peralatan
+modul sensor
+core mesin
+blok mesin
+silinder
+unit panel
+unit modul
+
+Satuan penyimpanan / kemasan:
+box
+dus
+karton
+karton besar
+karton kecil
+koli
+pak
+bundle
+ikat
+slab
+pallet
+container
+container mini
+crate
+bin
+tray
+rak
+slot

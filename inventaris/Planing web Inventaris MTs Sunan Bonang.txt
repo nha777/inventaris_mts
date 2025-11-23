@@ -1,0 +1,78 @@
+#APLIKASI INVENTARIS MTS SUNAN BONANG
+A.PENGGUNA
+● Admin (Sarpras): Memiliki akses penuh (Input, Edit, Hapus, Cetak Laporan, Cetak barcode).
+● Staf TU (Melihat ketersediaan barang dan memenuhi status request barang yang dibutuhkan madrasah)
+● Peminjam (Seperti buku Tamu): Bisa melihat ketersediaan barang atau mengajukan peminjaman alat (misal: Proyektor, komputer)
+
+B.ALUR KERJA
+1. Barang Masuk (Dengan Kondisi Barang serta asal barang dari ghibah atau dari servis rusak berat, sumber dana, harga beli jika ada dan deskripsi misal spesifikasi)
+2. Pelabelan di sertai QR CODE (ada label di bawah QR yang # gk bisa di scan dan di coret KB kondisi bagus, RR rusak ringan, RB rusak berat)
+3. Penempatan lokasi ruang atau divisi bagian
+4. Penempatan lokasi barang/diserahkan ke divisi apa
+5. Peminjaman/Pemakaian/Tersimpan
+6. Pemeliharaan/Mutasi
+7. Requesting barang atau wishlist (Butuh barang apa yang kurang untuk Madrasah)
+7. Laporan Aset
+
+#POIN PENTING HARUS ADA
+● Dashboard Statistik: Menampilkan total barang, total nilai aset (Rp), barang rusak, dan barang yang sedang dipinjam dalam bentuk grafik sederhana
+● Manajemen Barang (CRUD): Tambah, Lihat, Ubah, Hapus data barang. Buat QR Code sesuai jenis barang misal printer sendiri, LCD sendiri
+● Manajemen Lokasi/Ruangan: Mengelompokkan barang berdasarkan ruang (Contoh:Lab Komputer, Ruang Guru).
+● Manajemen Kategori Jenis
+● Input inventaris yang lama bisa diinput lewat excel xlsx dan terdapat templatenya
+● Transaksi Peminjaman & Pengembalian: Mencatat siapa yang meminjam, tanggal pinjam, dan tanggal kembali.
+● Laporan (Reporting): Fitur cetak ke PDF/Excel untuk laporan bulanan/tahunan (PDF dan excel)
+
+#VALUE ADDED TAMBAHAN PENTING
+A. Status barang
+- Baik, kondisi Baik (KB)
+- Rusak ringan (masih ada catatan bisa di perbaikin) .Rusak ringan (RR)
+- Rusak berat (Di rongsokkan/dibuang/nanti bisa diperbaiki kalau ada biaya). Rusak berat (RB)
+- Hilang
+B. QR Code
+- Setiap barang berhasil diinput, sistem otomatis membuat QR Code dan label kecil di bawahnya status barang KB, RR dan RB
+- Jika KB di coret maka kondisi barang bagus, jika KB dan RR di coret maka kondisi barang rusak ringan
+- QR Code bisa untuk inventarisasi ulang
+C. Perbedaan Perlakuan Aset tetap dan Aset lancar/barang habis pakai(beda halaman/page)
+- Aset Tetap: Meja, Kursi, Komputer (Dihitung penyusutannya, tidak berkurang jumlahnya kecuali rusak/hilang).
+- Barang Habis Pakai: Spidol, Kertas, Kapur, Tinta Printer (Stok berkurang setiap kali diambil).
+- Membedakan juga barang requesting atau wishlist (beda halaman)
+D. Notifikasi Pemeliharaan (Maintenance)
+- jika ada barang yang harus dirawat atau dimaintenance maka ada notifikasi pengingat
+contoh : printer harus diservice 6 bulan sekali atau printer ganti tinta setiap 2 bulan sekali
+
+#TECH STACK / TEKNOLOGI KODE YANG DIGUNAKAN
+a. PHP
+b. frontend:bootstrap 5
+c. Library : DomPDF, Endroid/QRcode, PHPoffice, datatables untuk mencari data dengan cepat
+
+
+
+1. Modul Peminjaman & Pengembalian (Sirkulasi)
+Ini fitur krusial. Saat ini kita baru bisa mendata barang, tapi belum bisa mencatat siapa yang meminjam.
+
+Target: Guru/Siswa meminjam Proyektor/Laptop.
+
+Fitur: Form Peminjaman (Scan QR Barang -> Pilih Peminjam -> Set Tanggal Kembali).
+
+Status: Barang yang sedang dipinjam tidak boleh bisa dipinjam orang lain.
+
+2. Dashboard Utama & Statistik (Grafik)
+Di perencanaan, kamu meminta: "Menampilkan total barang, total nilai aset (Rp), barang rusak, dan barang yang sedang dipinjam dalam bentuk grafik sederhana".
+
+Saat ini kita belum punya halaman Dashboard Utama (dashboard.php) yang menggabungkan data Aset Tetap + Habis Pakai + Nilai Uang.
+
+3. Laporan (Export PDF/Excel)
+Kamu meminta fitur: "Cetak ke PDF/Excel untuk laporan bulanan/tahunan".
+
+Saat ini kita baru punya fitur "Cetak Label QR". Kita belum punya fitur untuk mencetak Laporan Inventaris Lengkap (misal: Laporan Aset Ruang Guru Semester 1) untuk diserahkan ke Kepala Madrasah.
+
+4. Request / Wishlist Barang
+Fitur agar Guru/Staf TU bisa mengajukan permintaan: "Saya butuh Spidol baru" atau "Lab Komputer butuh AC baru".
+
+Nanti Admin Sarpras bisa menyetujui atau menolak request tersebut.
+
+5. Manajemen Master Data (Kategori & Lokasi)
+Saat ini kita menginput Kategori dan Lokasi lewat phpMyAdmin (Database).
+
+Kita perlu membuat halaman agar Admin bisa menambah Nama Ruangan Baru (misal: "Kelas 9C dibangun") atau Kategori Baru langsung dari aplikasi tanpa coding.
